@@ -3,6 +3,7 @@
 ## [0.3.3]
 
 ### Fixed
+
 - Plugin now imports at all. `plugin.py` used `Any`, `Optional`, `Dict`, `List`,
   `DefaultDict`, and `Tuple` in method signatures without importing them, so
   `import tags.plugin` raised `NameError` and every test errored at collection.
@@ -18,12 +19,14 @@
 - YAML parsing switched from `yaml.FullLoader` to `yaml.safe_load`.
 
 ### Changed
+
 - Moved to `src/` layout (`src/tags/`); version file is `src/tags/_version.py`.
 - `requires-python` lowered from `>=3.12` to `>=3.10` (broader support).
 - Dropped the undocumented `topic-tags` / `topic-auto` front-matter keys and the
   unused `on_nav` hook. The plugin scans the documented `tags` key only.
 
 ### Added
+
 - Type hints and explanatory comments across `plugin.py`.
 - Test suite rebuilt: 15 unit/edge tests plus a real `mkdocs build` integration
   test on a fixture site. Coverage ~93%.
@@ -38,14 +41,17 @@
 ## [0.3.0]
 
 ### Changed
+
 - Renamed PyPI distribution to `vexy-mkdocs-tags` (was `tags-macros-plugin`).
 - Migrated build to `hatchling` + `hatch-vcs` with VCS-derived version.
 - `requires-python` bumped to `>=3.12`.
 - `tags/__init__.py` now exposes `__version__`.
 
 ### Removed
+
 - Obsolete `setup.py` (buggy: `Path` used without import, hardcoded version).
 - Excess `[tool.hatch.envs.*]` / `[tool.hatch.scripts]` cruft from `pyproject.toml`.
 
 ### Added
+
 - `build.sh` / `publish.sh` convention scripts.

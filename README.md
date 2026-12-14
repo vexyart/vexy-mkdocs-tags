@@ -56,11 +56,11 @@ Tags sort case-insensitively; pages under each tag sort by title, so the output 
 
 ## Options
 
-| Option | Default | What it does |
-|---|---|---|
-| `tags_filename` | `tags.md` | Name of the generated file. |
-| `tags_folder` | `aux` | Where the file is written. Relative paths resolve beside `docs/`; absolute paths work too. Missing folders are created. |
-| `tags_template` | *(built-in)* | Path to your own Markdown + Jinja2 template. Omit to use the packaged one. |
+| Option          | Default      | What it does                                                                                                            |
+| --------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| `tags_filename` | `tags.md`    | Name of the generated file.                                                                                             |
+| `tags_folder`   | `aux`        | Where the file is written. Relative paths resolve beside `docs/`; absolute paths work too. Missing folders are created. |
+| `tags_template` | *(built-in)* | Path to your own Markdown + Jinja2 template. Omit to use the packaged one.                                              |
 
 ```yaml
 plugins:

@@ -31,11 +31,7 @@ classifiers = [
   "Topic :: Documentation",
   "Topic :: Software Development :: Documentation",
 ]
-dependencies = [
-  "mkdocs>=1.5",
-  "jinja2",
-  "PyYAML>=5.1",
-]
+dependencies = ["mkdocs>=1.5", "jinja2", "PyYAML>=5.1"]
 
 [project.optional-dependencies]
 dev = [
@@ -65,21 +61,13 @@ version-file = "src/tags/_version.py"
 packages = ["src/tags"]
 
 [tool.hatch.build.targets.sdist]
-include = [
-  "/src",
-  "/tests",
-  "/README.md",
-  "/CHANGELOG.md",
-  "/LICENSE.md",
-]
+include = ["/src", "/tests", "/README.md", "/CHANGELOG.md", "/LICENSE.md"]
 
 [tool.pytest.ini_options]
 minversion = "8.0"
 addopts = "-ra -q --color=yes"
 testpaths = ["tests"]
-filterwarnings = [
-  "ignore::DeprecationWarning",
-]
+filterwarnings = ["ignore::DeprecationWarning"]
 
 [tool.coverage.run]
 source = ["src/tags"]

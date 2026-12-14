@@ -1,4 +1,5 @@
 # this_file: AGENTS.md
+
 See [CLAUDE.md](CLAUDE.md) for full agent notes. Summary:
 
 - MkDocs plugin; source in `src/tags/`, tests in `tests/`.

@@ -1,10 +1,12 @@
 # this_file: CLAUDE.md
+
 # vexy-mkdocs-tags — agent notes
 
 MkDocs plugin. Reads `tags:` from each page's YAML front matter and generates one
 Markdown index grouping pages by tag.
 
 ## Layout
+
 - `src/tags/plugin.py` — the plugin. `TagsPlugin(BasePlugin)` with `on_config`
   (resolve output path) and `on_files` (scan sources, write the tags file,
   append it to the build). `get_metadata()` parses the triple-dash YAML header.
@@ -16,11 +18,13 @@ Markdown index grouping pages by tag.
   runs a real `mkdocs build` on a tiny fixture site.
 
 ## Entry point
+
 Registered as `tags = "tags.plugin:TagsPlugin"` — the public plugin name is
 `tags` (used in `mkdocs.yml`), so the top-level package stays `tags` even under
 the `src/` layout.
 
 ## Conventions
+
 - Versioning: hatch-vcs from `vX.Y.Z` git tags. Never hand-edit versions.
 - `from __future__ import annotations` is required — annotations reference types
   lazily so imports stay light and Python 3.10 works.
@@ -28,6 +32,7 @@ the `src/` layout.
 - Release: `uvx gitnextver@latest .` (commits, tags, pushes; release.yml publishes to PyPI).
 
 ## Watch out
+
 - Default template output is the documented `# Contents grouped by tag` format.
   Earlier releases (≤0.3.2) shipped a divergent "Index of Topics" template that
   did not match the README; v1.0.0 aligns them.

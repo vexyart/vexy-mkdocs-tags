@@ -53,11 +53,11 @@ Tags sort case-insensitively; pages under each tag sort by title. Style `h2.tag`
 
 ## Options
 
-| Option | Default | What it does |
-|---|---|---|
-| `tags_filename` | `tags.md` | Name of the generated file. |
-| `tags_folder` | `aux` | Where the file is written. Relative paths resolve beside `docs/`, so writing it does not retrigger `mkdocs serve`. Absolute paths work too; missing folders are created. |
-| `tags_template` | *(built-in)* | Path to your own Markdown + Jinja2 template. `None` uses the packaged one. |
+| Option          | Default      | What it does                                                                                                                                                             |
+| --------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `tags_filename` | `tags.md`    | Name of the generated file.                                                                                                                                              |
+| `tags_folder`   | `aux`        | Where the file is written. Relative paths resolve beside `docs/`, so writing it does not retrigger `mkdocs serve`. Absolute paths work too; missing folders are created. |
+| `tags_template` | *(built-in)* | Path to your own Markdown + Jinja2 template. `None` uses the packaged one.                                                                                               |
 
 Example with all options:
 
